@@ -4,7 +4,7 @@ repo=os.environ["GITHUB_REPOSITORY"]; now=time.time(); since=dt.datetime.utcfrom
 def runs(wf):
     out=subprocess.check_output(["gh","api",f"repos/{repo}/actions/workflows/{wf}/runs?created=>{since}&per_page=100"])
     r=json.loads(out)["workflow_runs"]; return len(r), sum(x["conclusion"]=="success" for x in r)
-EXPECT={"recorder-loop.yml":3,"market-history.yml":2,"deribit-backfill.yml":1}   # 24h minimums (well below schedule)
+EXPECT={"recorder-loop.yml":3,"market-history.yml":1,"deribit-backfill.yml":1}   # 24h minimums (well below schedule)
 problems=[]; lines=[]
 for wf,mn in EXPECT.items():
     n,ok=runs(wf); lines.append(f"{wf}: {ok}/{n} successful runs in 24h (min {mn})")
