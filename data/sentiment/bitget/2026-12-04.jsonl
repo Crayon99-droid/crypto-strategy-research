@@ -306,3 +306,17 @@
 {"key":"BTCUSDT","longAccountRatio":"0.8498","shortAccountRatio":"0.1502","longShortAccountRatio":"5.6577","ts":"1796363400000"}
 {"key":"BTCUSDT","longAccountRatio":"0.8494","shortAccountRatio":"0.1506","longShortAccountRatio":"5.6401","ts":"1796363700000"}
 {"key":"BTCUSDT","longAccountRatio":"0.8488","shortAccountRatio":"0.1512","longShortAccountRatio":"5.6137","ts":"1796364000000"}
+{"key":"XAUUSDT","longAccountRatio":"0.7651","shortAccountRatio":"0.2349","longShortAccountRatio":"3.2571","ts":"1796364300000"}
+{"key":"XAUUSDT","longAccountRatio":"0.7707","shortAccountRatio":"0.2293","longShortAccountRatio":"3.361","ts":"1796364600000"}
+{"key":"XAUUSDT","longAccountRatio":"0.7622","shortAccountRatio":"0.2378","longShortAccountRatio":"3.2052","ts":"1796364900000"}
+{"key":"XAUTUSDT","longAccountRatio":"0.6447","shortAccountRatio":"0.3553","longShortAccountRatio":"1.8145","ts":"1796364300000"}
+{"key":"XAUTUSDT","longAccountRatio":"0.65","shortAccountRatio":"0.35","longShortAccountRatio":"1.8571","ts":"1796364600000"}
+{"key":"XAUTUSDT","longAccountRatio":"0.6548","shortAccountRatio":"0.3452","longShortAccountRatio":"1.8968","ts":"1796364900000"}
+{"key":"XAUTUSDT","longAccountRatio":"0.6503","shortAccountRatio":"0.3497","longShortAccountRatio":"1.8595","ts":"1796365200000"}
+{"key":"NVDAUSDT","longAccountRatio":"0.8203","shortAccountRatio":"0.1797","longShortAccountRatio":"4.5648","ts":"1796364300000"}
+{"key":"NVDAUSDT","longAccountRatio":"0.8197","shortAccountRatio":"0.1803","longShortAccountRatio":"4.5463","ts":"1796364600000"}
+{"key":"NVDAUSDT","longAccountRatio":"0.8188","shortAccountRatio":"0.1812","longShortAccountRatio":"4.5187","ts":"1796364900000"}
+{"key":"NVDAUSDT","longAccountRatio":"0.8223","shortAccountRatio":"0.1777","longShortAccountRatio":"4.6274","ts":"1796365200000"}
+{"key":"BTCUSDT","longAccountRatio":"0.8482","shortAccountRatio":"0.1518","longShortAccountRatio":"5.5876","ts":"1796364300000"}
+{"key":"BTCUSDT","longAccountRatio":"0.8491","shortAccountRatio":"0.1509","longShortAccountRatio":"5.6269","ts":"1796364600000"}
+{"key":"BTCUSDT","longAccountRatio":"0.849","shortAccountRatio":"0.151","longShortAccountRatio":"5.6225","ts":"1796364900000"}
