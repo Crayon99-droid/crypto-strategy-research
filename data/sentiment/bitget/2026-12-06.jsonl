@@ -857,3 +857,16 @@
 {"key":"BTCUSDT","longAccountRatio":"0.7785","shortAccountRatio":"0.2215","longShortAccountRatio":"3.5146","ts":"1796582100000"}
 {"key":"BTCUSDT","longAccountRatio":"0.7778","shortAccountRatio":"0.2222","longShortAccountRatio":"3.5004","ts":"1796582400000"}
 {"key":"BTCUSDT","longAccountRatio":"0.7776","shortAccountRatio":"0.2224","longShortAccountRatio":"3.4964","ts":"1796582700000"}
+{"key":"XAUUSDT","longAccountRatio":"0.7274","shortAccountRatio":"0.2726","longShortAccountRatio":"2.6683","ts":"1796582700000"}
+{"key":"XAUUSDT","longAccountRatio":"0.7265","shortAccountRatio":"0.2735","longShortAccountRatio":"2.6563","ts":"1796583000000"}
+{"key":"XAUUSDT","longAccountRatio":"0.7295","shortAccountRatio":"0.2705","longShortAccountRatio":"2.6968","ts":"1796583300000"}
+{"key":"XAUUSDT","longAccountRatio":"0.7304","shortAccountRatio":"0.2696","longShortAccountRatio":"2.7091","ts":"1796583600000"}
+{"key":"XAUUSDT","longAccountRatio":"0.7285","shortAccountRatio":"0.2715","longShortAccountRatio":"2.6832","ts":"1796583900000"}
+{"key":"NVDAUSDT","longAccountRatio":"0.8235","shortAccountRatio":"0.1765","longShortAccountRatio":"4.6657","ts":"1796583000000"}
+{"key":"NVDAUSDT","longAccountRatio":"0.826","shortAccountRatio":"0.174","longShortAccountRatio":"4.7471","ts":"1796583300000"}
+{"key":"NVDAUSDT","longAccountRatio":"0.8253","shortAccountRatio":"0.1747","longShortAccountRatio":"4.724","ts":"1796583600000"}
+{"key":"NVDAUSDT","longAccountRatio":"0.8243","shortAccountRatio":"0.1757","longShortAccountRatio":"4.6915","ts":"1796583900000"}
+{"key":"BTCUSDT","longAccountRatio":"0.7777","shortAccountRatio":"0.2223","longShortAccountRatio":"3.4984","ts":"1796583000000"}
+{"key":"BTCUSDT","longAccountRatio":"0.7782","shortAccountRatio":"0.2218","longShortAccountRatio":"3.5085","ts":"1796583300000"}
+{"key":"BTCUSDT","longAccountRatio":"0.7775","shortAccountRatio":"0.2225","longShortAccountRatio":"3.4943","ts":"1796583600000"}
+{"key":"BTCUSDT","longAccountRatio":"0.7783","shortAccountRatio":"0.2217","longShortAccountRatio":"3.5105","ts":"1796583900000"}
