@@ -56,7 +56,7 @@ def news():
 EXCL = re.compile(r'\b(ETF|ETN|ProShares|Direxion|iShares|SPDR|Invesco|Vanguard|Leveraged|Ultra|[23]X|Fund|Warrant|Rights?|Units?)\b', re.I)
 def universe():
     f = f'{ST}/universe.csv'
-    if os.path.exists(f): return pd.read_csv(f)
+    if os.path.exists(f): return pd.read_csv(f, keep_default_na=False, na_values=[])
     a = get('https://paper-api.alpaca.markets/v2/assets', {'status': 'all', 'asset_class': 'us_equity'})
     u = pd.DataFrame([{k: x.get(k) for k in ['symbol', 'name', 'exchange', 'status', 'tradable']} for x in a])
     u = u[u.exchange.isin(['NYSE', 'NASDAQ', 'AMEX', 'ARCA', 'BATS'])]
@@ -81,7 +81,7 @@ def daily(u):
 
 # ---------- stage 3: per-day minute bars for gap candidates ----------
 def candidates():
-    D = pd.concat([pd.read_csv(f'{ST}/daily/{x}') for x in sorted(os.listdir(f'{ST}/daily'))])
+    D = pd.concat([pd.read_csv(f'{ST}/daily/{x}', keep_default_na=False, na_values=['']) for x in sorted(os.listdir(f'{ST}/daily'))])
     D = D.sort_values(['sym', 'date']); D['pc'] = D.groupby('sym').c.shift(1); D['pv'] = D.groupby('sym').v.shift(1)
     D['og'] = D.o / D.pc - 1
     c = D[(D.pc >= 2) & (D.og.abs() >= 0.025) & (D.v >= 200_000) & (D.date >= '2018-01-01')]
