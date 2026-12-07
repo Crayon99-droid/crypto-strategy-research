@@ -69,7 +69,7 @@ def daily(u):
     for y in range(2017, this_year + 1):
         f = f'{d}/{y}.csv.gz'
         if os.path.exists(f) and y < this_year: continue
-        end = f'{y}-12-31' if y < this_year else str(dt.date.today())
+        end = f'{y}-12-31' if y < this_year else str(dt.date.today() - dt.timedelta(days=1))  # free plan: no SIP data from the last 15 min
         recs = []
         for i in range(0, len(syms), 400):
             for s, v in bars(syms[i:i + 400], '1Day', f'{y}-01-01', end).items():
