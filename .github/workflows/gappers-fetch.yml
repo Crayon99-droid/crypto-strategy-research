@@ -1,0 +1,35 @@
+name: gappers-fetch
+# One-off history fetch for the news-gapper study (Alpaca free SIP data). Saves to branch data-stocks.
+# Runs ~5h10m, commits, and re-dispatches itself until tools/gappers_fetch.py reports done.
+on: { workflow_dispatch: {} }
+permissions: { contents: write, actions: write }
+concurrency: { group: gappers-fetch, cancel-in-progress: false }
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with: { ref: data-stocks, path: store }
+      - run: pip install -q pandas
+      - name: fetch
+        env:
+          ALPACA_KEY_ID: ${{ secrets.ALPACA_KEY_ID }}
+          ALPACA_SECRET: ${{ secrets.ALPACA_SECRET }}
+          MAX_SECONDS: '18600'
+        run: python3 tools/gappers_fetch.py all
+      - name: commit
+        if: always()
+        run: |
+          cd store
+          git config user.name "helios-recorder"; git config user.email "helios-recorder@users.noreply.github.com"
+          git add -A; git commit -qm "gapper data $(date -u +%FT%H:%MZ)" || exit 0
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && break; sleep 5; done
+      - name: continue
+        if: always()
+        env: { GH_TOKEN: '${{ github.token }}' }
+        run: |
+          if [ "$(cat status.txt 2>/dev/null)" = "more" ]; then
+            gh api -X POST repos/${{ github.repository }}/actions/workflows/gappers-fetch.yml/dispatches -f ref=main
+          fi
