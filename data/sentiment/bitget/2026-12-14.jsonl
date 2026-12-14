@@ -548,3 +548,16 @@
 {"key":"BTCUSDT","longAccountRatio":"0.7243","shortAccountRatio":"0.2757","longShortAccountRatio":"2.6271","ts":"1797251400000"}
 {"key":"BTCUSDT","longAccountRatio":"0.7232","shortAccountRatio":"0.2768","longShortAccountRatio":"2.6127","ts":"1797251700000"}
 {"key":"BTCUSDT","longAccountRatio":"0.725","shortAccountRatio":"0.275","longShortAccountRatio":"2.6363","ts":"1797252000000"}
+{"key":"XAUUSDT","longAccountRatio":"0.6967","shortAccountRatio":"0.3033","longShortAccountRatio":"2.297","ts":"1797252300000"}
+{"key":"XAUUSDT","longAccountRatio":"0.699","shortAccountRatio":"0.301","longShortAccountRatio":"2.3222","ts":"1797252600000"}
+{"key":"XAUUSDT","longAccountRatio":"0.6988","shortAccountRatio":"0.3012","longShortAccountRatio":"2.32","ts":"1797252900000"}
+{"key":"XAUUSDT","longAccountRatio":"0.702","shortAccountRatio":"0.298","longShortAccountRatio":"2.3557","ts":"1797253200000"}
+{"key":"NVDAUSDT","longAccountRatio":"0.8465","shortAccountRatio":"0.1535","longShortAccountRatio":"5.5146","ts":"1797252300000"}
+{"key":"NVDAUSDT","longAccountRatio":"0.8486","shortAccountRatio":"0.1514","longShortAccountRatio":"5.605","ts":"1797252600000"}
+{"key":"NVDAUSDT","longAccountRatio":"0.8524","shortAccountRatio":"0.1476","longShortAccountRatio":"5.775","ts":"1797252900000"}
+{"key":"NVDAUSDT","longAccountRatio":"0.8529","shortAccountRatio":"0.1471","longShortAccountRatio":"5.798","ts":"1797253200000"}
+{"key":"BTCUSDT","longAccountRatio":"0.725","shortAccountRatio":"0.275","longShortAccountRatio":"2.6363","ts":"1797252300000"}
+{"key":"BTCUSDT","longAccountRatio":"0.7242","shortAccountRatio":"0.2758","longShortAccountRatio":"2.6258","ts":"1797252600000"}
+{"key":"BTCUSDT","longAccountRatio":"0.7257","shortAccountRatio":"0.2743","longShortAccountRatio":"2.6456","ts":"1797252900000"}
+{"key":"BTCUSDT","longAccountRatio":"0.7252","shortAccountRatio":"0.2748","longShortAccountRatio":"2.639","ts":"1797253200000"}
+{"key":"BTCUSDT","longAccountRatio":"0.7261","shortAccountRatio":"0.2739","longShortAccountRatio":"2.6509","ts":"1797253500000"}
