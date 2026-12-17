@@ -1086,3 +1086,4 @@
 2026-12-17T17:58:29+00:00 gate: 36 new rows, 0 errors | bitget: 16 new rows, 0 errors | myfxbook: skipped (no secret) | oanda: skipped (no secret)
 2026-12-17T18:18:29+00:00 gate: 36 new rows, 0 errors | bitget: 16 new rows, 0 errors | myfxbook: skipped (no secret) | oanda: skipped (no secret)
 2026-12-17T18:38:27+00:00 gate: 36 new rows, 0 errors | bitget: 16 new rows, 0 errors | myfxbook: skipped (no secret) | oanda: skipped (no secret)
+2026-12-17T18:58:27+00:00 gate: 36 new rows, 0 errors | bitget: 16 new rows, 0 errors | myfxbook: skipped (no secret) | oanda: skipped (no secret)
