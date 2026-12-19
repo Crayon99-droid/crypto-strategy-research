@@ -1,10 +1,10 @@
 {
- "data_through": "2026-12-17",
- "closed_trades": 34,
- "open_trades": 1,
- "mean_net_bp": -19.6,
- "t_stat": -0.23,
- "win_rate": 47.1,
- "total_net_pct": -6.66,
+ "data_through": "2026-12-18",
+ "closed_trades": 35,
+ "open_trades": 0,
+ "mean_net_bp": -12.1,
+ "t_stat": -0.14,
+ "win_rate": 48.6,
+ "total_net_pct": -4.23,
  "status": "RUNNING"
 }
