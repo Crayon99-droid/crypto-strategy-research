@@ -18556,3 +18556,10 @@ ts_utc,ex,rows,error
 2026-12-19T16:43,gate,1036,
 2026-12-19T16:43,mexc,1121,
 2026-12-19T16:43,hyperliquid,178,
+2026-12-19T17:03,binance,0,urllib.error.HTTPError: HTTP Error 451:
+2026-12-19T17:03,bybit,0,urllib.error.HTTPError: HTTP Error 403: Forbidden
+2026-12-19T17:03,okx,556,
+2026-12-19T17:03,bitget,922,
+2026-12-19T17:03,gate,1036,
+2026-12-19T17:03,mexc,1121,
+2026-12-19T17:03,hyperliquid,178,
