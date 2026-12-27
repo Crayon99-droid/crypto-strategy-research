@@ -1767,3 +1767,4 @@
 2026-12-27T16:51:27+00:00 gate: 36 new rows, 0 errors | bitget: 4 new rows, 3 errors XAUUSDT HTTPError HTTP Error 400: Bad Request | myfxbook: skipped (no secret) | oanda: skipped (no secret)
 2026-12-27T17:11:26+00:00 gate: 36 new rows, 0 errors | bitget: 4 new rows, 3 errors XAUUSDT HTTPError HTTP Error 400: Bad Request | myfxbook: skipped (no secret) | oanda: skipped (no secret)
 2026-12-27T17:31:27+00:00 gate: 36 new rows, 0 errors | bitget: 4 new rows, 3 errors XAUUSDT HTTPError HTTP Error 400: Bad Request | myfxbook: skipped (no secret) | oanda: skipped (no secret)
+2026-12-27T17:51:26+00:00 gate: 36 new rows, 0 errors | bitget: 4 new rows, 3 errors XAUUSDT HTTPError HTTP Error 400: Bad Request | myfxbook: skipped (no secret) | oanda: skipped (no secret)
