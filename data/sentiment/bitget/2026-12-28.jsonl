@@ -776,3 +776,16 @@
 {"key":"BTCUSDT","longAccountRatio":"0.706","shortAccountRatio":"0.294","longShortAccountRatio":"2.4013","ts":"1798488600000"}
 {"key":"BTCUSDT","longAccountRatio":"0.7045","shortAccountRatio":"0.2955","longShortAccountRatio":"2.384","ts":"1798488900000"}
 {"key":"BTCUSDT","longAccountRatio":"0.704","shortAccountRatio":"0.296","longShortAccountRatio":"2.3783","ts":"1798489200000"}
+{"key":"XAUUSDT","longAccountRatio":"0.8042","shortAccountRatio":"0.1958","longShortAccountRatio":"4.1072","ts":"1798489500000"}
+{"key":"XAUUSDT","longAccountRatio":"0.8047","shortAccountRatio":"0.1953","longShortAccountRatio":"4.1203","ts":"1798489800000"}
+{"key":"XAUUSDT","longAccountRatio":"0.8083","shortAccountRatio":"0.1917","longShortAccountRatio":"4.2164","ts":"1798490100000"}
+{"key":"XAUUSDT","longAccountRatio":"0.8047","shortAccountRatio":"0.1953","longShortAccountRatio":"4.1203","ts":"1798490400000"}
+{"key":"NVDAUSDT","longAccountRatio":"0.78","shortAccountRatio":"0.22","longShortAccountRatio":"3.5454","ts":"1798489500000"}
+{"key":"NVDAUSDT","longAccountRatio":"0.7844","shortAccountRatio":"0.2156","longShortAccountRatio":"3.6382","ts":"1798489800000"}
+{"key":"NVDAUSDT","longAccountRatio":"0.7796","shortAccountRatio":"0.2204","longShortAccountRatio":"3.5372","ts":"1798490100000"}
+{"key":"NVDAUSDT","longAccountRatio":"0.7815","shortAccountRatio":"0.2185","longShortAccountRatio":"3.5766","ts":"1798490400000"}
+{"key":"BTCUSDT","longAccountRatio":"0.7051","shortAccountRatio":"0.2949","longShortAccountRatio":"2.3909","ts":"1798489500000"}
+{"key":"BTCUSDT","longAccountRatio":"0.7063","shortAccountRatio":"0.2937","longShortAccountRatio":"2.4048","ts":"1798489800000"}
+{"key":"BTCUSDT","longAccountRatio":"0.7067","shortAccountRatio":"0.2933","longShortAccountRatio":"2.4094","ts":"1798490100000"}
+{"key":"BTCUSDT","longAccountRatio":"0.7053","shortAccountRatio":"0.2947","longShortAccountRatio":"2.3932","ts":"1798490400000"}
+{"key":"BTCUSDT","longAccountRatio":"0.7047","shortAccountRatio":"0.2953","longShortAccountRatio":"2.3863","ts":"1798490700000"}
