@@ -740,3 +740,16 @@
 {"key":"BTCUSDT","longAccountRatio":"0.705","shortAccountRatio":"0.295","longShortAccountRatio":"2.3898","ts":"1798485000000"}
 {"key":"BTCUSDT","longAccountRatio":"0.7042","shortAccountRatio":"0.2958","longShortAccountRatio":"2.3806","ts":"1798485300000"}
 {"key":"BTCUSDT","longAccountRatio":"0.7041","shortAccountRatio":"0.2959","longShortAccountRatio":"2.3795","ts":"1798485600000"}
+{"key":"XAUUSDT","longAccountRatio":"0.8009","shortAccountRatio":"0.1991","longShortAccountRatio":"4.0226","ts":"1798485900000"}
+{"key":"XAUUSDT","longAccountRatio":"0.8098","shortAccountRatio":"0.1902","longShortAccountRatio":"4.2576","ts":"1798486200000"}
+{"key":"XAUUSDT","longAccountRatio":"0.8045","shortAccountRatio":"0.1955","longShortAccountRatio":"4.115","ts":"1798486500000"}
+{"key":"XAUUSDT","longAccountRatio":"0.804","shortAccountRatio":"0.196","longShortAccountRatio":"4.102","ts":"1798486800000"}
+{"key":"NVDAUSDT","longAccountRatio":"0.7815","shortAccountRatio":"0.2185","longShortAccountRatio":"3.5766","ts":"1798485900000"}
+{"key":"NVDAUSDT","longAccountRatio":"0.7795","shortAccountRatio":"0.2205","longShortAccountRatio":"3.5351","ts":"1798486200000"}
+{"key":"NVDAUSDT","longAccountRatio":"0.7798","shortAccountRatio":"0.2202","longShortAccountRatio":"3.5413","ts":"1798486500000"}
+{"key":"NVDAUSDT","longAccountRatio":"0.7801","shortAccountRatio":"0.2199","longShortAccountRatio":"3.5475","ts":"1798486800000"}
+{"key":"BTCUSDT","longAccountRatio":"0.704","shortAccountRatio":"0.296","longShortAccountRatio":"2.3783","ts":"1798485900000"}
+{"key":"BTCUSDT","longAccountRatio":"0.7041","shortAccountRatio":"0.2959","longShortAccountRatio":"2.3795","ts":"1798486200000"}
+{"key":"BTCUSDT","longAccountRatio":"0.7041","shortAccountRatio":"0.2959","longShortAccountRatio":"2.3795","ts":"1798486500000"}
+{"key":"BTCUSDT","longAccountRatio":"0.7036","shortAccountRatio":"0.2964","longShortAccountRatio":"2.3738","ts":"1798486800000"}
+{"key":"BTCUSDT","longAccountRatio":"0.7037","shortAccountRatio":"0.2963","longShortAccountRatio":"2.3749","ts":"1798487100000"}
