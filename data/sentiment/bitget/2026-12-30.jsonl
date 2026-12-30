@@ -228,3 +228,15 @@
 {"key":"BTCUSDT","longAccountRatio":"0.721","shortAccountRatio":"0.279","longShortAccountRatio":"2.5842","ts":"1798611300000"}
 {"key":"BTCUSDT","longAccountRatio":"0.7203","shortAccountRatio":"0.2797","longShortAccountRatio":"2.5752","ts":"1798611600000"}
 {"key":"BTCUSDT","longAccountRatio":"0.7193","shortAccountRatio":"0.2807","longShortAccountRatio":"2.5625","ts":"1798611900000"}
+{"key":"XAUUSDT","longAccountRatio":"0.831","shortAccountRatio":"0.169","longShortAccountRatio":"4.9171","ts":"1798612200000"}
+{"key":"XAUUSDT","longAccountRatio":"0.8242","shortAccountRatio":"0.1758","longShortAccountRatio":"4.6882","ts":"1798612500000"}
+{"key":"XAUUSDT","longAccountRatio":"0.8277","shortAccountRatio":"0.1723","longShortAccountRatio":"4.8038","ts":"1798612800000"}
+{"key":"XAUUSDT","longAccountRatio":"0.818","shortAccountRatio":"0.182","longShortAccountRatio":"4.4945","ts":"1798613100000"}
+{"key":"NVDAUSDT","longAccountRatio":"0.7816","shortAccountRatio":"0.2184","longShortAccountRatio":"3.5787","ts":"1798612200000"}
+{"key":"NVDAUSDT","longAccountRatio":"0.7815","shortAccountRatio":"0.2185","longShortAccountRatio":"3.5766","ts":"1798612500000"}
+{"key":"NVDAUSDT","longAccountRatio":"0.7832","shortAccountRatio":"0.2168","longShortAccountRatio":"3.6125","ts":"1798612800000"}
+{"key":"NVDAUSDT","longAccountRatio":"0.7843","shortAccountRatio":"0.2157","longShortAccountRatio":"3.636","ts":"1798613100000"}
+{"key":"BTCUSDT","longAccountRatio":"0.7194","shortAccountRatio":"0.2806","longShortAccountRatio":"2.5637","ts":"1798612200000"}
+{"key":"BTCUSDT","longAccountRatio":"0.7163","shortAccountRatio":"0.2837","longShortAccountRatio":"2.5248","ts":"1798612500000"}
+{"key":"BTCUSDT","longAccountRatio":"0.7152","shortAccountRatio":"0.2848","longShortAccountRatio":"2.5112","ts":"1798612800000"}
+{"key":"BTCUSDT","longAccountRatio":"0.7137","shortAccountRatio":"0.2863","longShortAccountRatio":"2.4928","ts":"1798613100000"}
