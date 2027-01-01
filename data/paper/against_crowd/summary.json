@@ -1,7 +1,7 @@
 {
- "data_through": "2026-12-30",
+ "data_through": "2026-12-31",
  "closed_trades": 38,
- "open_trades": 0,
+ "open_trades": 1,
  "mean_net_bp": -4.7,
  "t_stat": -0.06,
  "win_rate": 50.0,
